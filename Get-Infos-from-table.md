@@ -1,10 +1,6 @@
-# Editing a Table with Tauri, Vue.js, and Rusqlite
+# Get a Table with Tauri, Vue.js, and Rusqlite
 
-In this tutorial, we will learn how to edit existing records in a table using Tauri, Vue.js, and the Rusqlite database. We'll build upon the previous tutorial, [Creating a Table with Tauri, Vue.js, and Rusqlite](link-to-previous-tutorial), where we created a table.
-
-## Prerequisites
-
-Before starting this tutorial, ensure that you have completed the prerequisites mentioned in the [Tauri documentation](https://tauri.app/v1/guides/getting-started/prerequisites).
+In this tutorial, we will learn how to get existing records in a table using Tauri, Vue.js, and the Rusqlite database. We'll build upon the previous tutorial, [editing a Table with Tauri, Vue.js, and Rusqlite](link-to-previous-tutorial), where we edited a table.
 
 ## Step 1: Project Structure
 
@@ -32,7 +28,7 @@ import GetTable from "./components/GetTable.vue";
 
 ## Step 3: Implement the Edit Table Component
 
-In `src/components/EditTable.vue`, create a form to edit existing records in the table:
+In `src/components/GetTable.vue`, create a form to edit existing records in the table:
 
 ```vue
 <template>
