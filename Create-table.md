@@ -1,9 +1,10 @@
 # Creating a Table with Tauri, Vue.js, and Rusqlite
 
-### Step 1: Project Structure
+## Step 1: Project Structure
+
 In your project structure, you should have the following files and directories:
 
-#### src/App.vue
+#### `src/App.vue`
 ```vue
 <template>
   <!-- ... -->
@@ -17,7 +18,7 @@ In your project structure, you should have the following files and directories:
 </style>
 ```
 
-#### src/components/CreateTable.vue
+#### `src/components/CreateTable.vue`
 ```vue
 <template>
   <!-- ... -->
@@ -28,12 +29,12 @@ In your project structure, you should have the following files and directories:
 </script>
 ```
 
-#### src-tauri/src/main.rs
+#### `src-tauri/src/main.rs`
 ```rust
 // ... Rust code
 ```
 
-### Step 2: Create the Create Table Component
+## Step 2: Create the Create Table Component
 
 In `src/App.vue`, import and use the `CreateTable` component:
 
@@ -61,7 +62,7 @@ import CreateTable from "./components/CreateTable.vue";
 </style>
 ```
 
-### Step 3: Implement the Create Table Component
+## Step 3: Implement the Create Table Component
 
 In `src/components/CreateTable.vue`, create a button to create the table:
 
@@ -91,12 +92,34 @@ export default {
 </script>
 ```
 
-### Step 4: Implement the Rust Function
+## Step 4: Implement the Rust Function
+
+In `Cargo.toml`, add the Rusqlite dependency:
+
+```toml
+[dependencies]
+rusqlite = "0.29.0"
+```
 
 In `src-tauri/src/main.rs`, implement the Rust function to create the table:
 
 ```rust
-// ... Other imports and definitions
+use rusqlite::{Connection, params};
+use serde::{Deserialize, Serialize};
+use tauri::Result;
+
+#[derive(Debug, Serialize, Deserialize, PartialEq, Clone)]
+struct PacketInfo {
+    mac_source: String,
+    mac_destination: String,
+    ethertype: String,
+    ip_source: String,
+    ip_destination: String,
+    protocol: String,
+    port_source: String,
+    port_destination: String,
+    count: u32,
+}
 
 #[tauri::command]
 fn create_table() -> Result<()> {
