@@ -125,7 +125,7 @@ fn insert_packet_info(packet_info: PacketInfo) -> Result<()> {
 
 fn main() {
     tauri::Builder::default()
-        .invoke_handler(tauri::generate_handler![create_table,insert_packet_info, get_packet_infos])
+        .invoke_handler(tauri::generate_handler![create_table,insert_packet_info])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
 }
