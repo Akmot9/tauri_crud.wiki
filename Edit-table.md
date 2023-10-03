@@ -23,11 +23,11 @@ In `src/App.vue`, import and use the `EditTable` component:
 ```vue
       <section>
         <h2>Add Packet Info Component</h2>
-        <AddPacketInfo />
+        <EditTable />
       </section>
 ```
 ```vue
-import AddPacketInfo from "./components/EditTable.vue";
+import EditTable from "./components/EditTable.vue";
 ```
 
 ## Step 3: Implement the Edit Table Component
