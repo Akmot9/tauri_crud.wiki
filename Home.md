@@ -8,7 +8,7 @@ This Wiki is your central hub for all documentation related to the Tauri crud tu
 ## Sections
 
 - [Getting Started](Getting-Started)
-- [Installation](Installation)
+- [Set up project](https://github.com/Akmot9/tauri_crud/wiki/Set-up-project)
 - [Usage](Usage)
 - [Contributing](Contributing)
 - [FAQ](FAQ)
