@@ -1,6 +1,5 @@
-# Welcome to the [Your Project Name] Wiki!
+# Welcome to the Tauri crud tutorial Wiki!
 
-![Project Logo](link_to_your_logo.png)
 
 ## Introduction
 
