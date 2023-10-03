@@ -3,7 +3,7 @@
 
 ## Introduction
 
-This Wiki is your central hub for all documentation related to [Your Project Name]. Whether you're a developer, contributor, or user, you'll find valuable information here to help you understand and navigate our project.
+This Wiki is your central hub for all documentation related to the Tauri crud tutorial. Whether you're a developer, contributor, or user, you'll find valuable information here to help you understand and navigate our project.
 
 ## Sections
 
