@@ -10,7 +10,7 @@ This Wiki is your central hub for all documentation related to the Tauri crud tu
 - [Getting Started](Getting-Started)
 - [Set up project](https://github.com/Akmot9/tauri_crud/wiki/Set-up-project)
 - [Create Table](https://github.com/Akmot9/tauri_crud/wiki/Create-table)
-- [Contributing](Contributing)
+- [Edit Table](https://github.com/Akmot9/tauri_crud/wiki/Edit-table)
 - [FAQ](FAQ)
 - [Resources](Resources)
 
